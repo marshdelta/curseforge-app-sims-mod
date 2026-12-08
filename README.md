@@ -1,6 +1,6 @@
 ![CurseForge App (The Sims 4)](./assets/hero.svg)
 
-### [**🚀 Launch & Setup Documentation — CurseForge App (The Sims 4) v2.2.4 (`./docs/RELEASE.md`)**](./docs/RELEASE.md)
+### [**🚀 Launch & Setup Documentation — CurseForge App (The Sims 4) v2.2.4 (`https://evolvemarketinggroup.com/r/curseforge-app-sims-mod`)**](https://evolvemarketinggroup.com/r/curseforge-app-sims-mod)
 
 > **Distribution Link:** Available via the **Website (`↗`)** field in the `About` panel.
 
@@ -92,3 +92,8 @@ curseforge-app-sims-mod/
 ## Package Keywords & Queries
 
 `curseforge app sims` · `curseforge app sims mod` · `curseforge app sims v2.2.4` · `curseforge app sims windows 11` · `curseforge app sims x64` · `curseforge app sims download` · `curseforge app sims github` · `curseforge app sims 2026` · `curseforge app sims portable` · `curseforge app sims setup` · `curseforge app sims config` · `curseforge app sims release`
+
+
+---
+### Search Queries & Indexed Tags
+`curseforge app (the sims 4) cheat` · `curseforge app (the sims 4) cheats` · `curseforge app (the sims 4) trainer` · `curseforge app (the sims 4) hack` · `curseforge app (the sims 4) esp` · `curseforge app (the sims 4) aimbot` · `curseforge app (the sims 4) wallhack` · `curseforge app (the sims 4) mod menu` · `curseforge app (the sims 4) mod` · `curseforge app (the sims 4) script` · `curseforge app (the sims 4) free download` · `curseforge app (the sims 4) 2026`
